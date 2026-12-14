@@ -1,0 +1,15 @@
+{
+  "name": "frosty-mountain-c0abqambad",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "triggers": {
+    "crons": ["*/5 * * * *"]
+  },
+  "d1_databases": [
+    {
+      "binding": "QAMBAD",
+      "database_name": "qambad",
+      "database_id": "0292ff9f-858e-42dc-93a4-3f4691131751"
+    }
+  ]
+}
